@@ -1,0 +1,6 @@
+{
+  "name": "CCSAFE Cybersecurity Platform",
+  "description": "Enterprise-grade SaaS platform for website creation, cybersecurity operations, compliance, and monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
